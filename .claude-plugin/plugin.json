@@ -1,0 +1,10 @@
+{
+  "name": "startup-product",
+  "description": "Startup with AI Dev — product skills for founders and product owners: product start, competitors, team plan, resources & financial plan, ideas, product questions, custdev, product review.",
+  "author": {
+    "name": "Sergey Yarlov",
+    "url": "https://github.com/cthtuf"
+  },
+  "homepage": "https://github.com/cthtuf/startup-skills",
+  "license": "CC-BY-NC-4.0"
+}

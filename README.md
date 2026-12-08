@@ -1,0 +1,41 @@
+# startup-product
+
+Product skills of **Startup with AI Dev** for founders and product owners. Part of the
+[startup-skills](https://github.com/cthtuf/startup-skills) marketplace; requires the base plugin `startup`.
+
+| Skill | What it does |
+|---|---|
+| `product-start` | Starting point: fills «The Product» and «Vision & Strategy» in Notion through questions, extracts ideas |
+| `product-competitors` | Finds competitors on the web, their features and prices, fills Competitive Analysis and a price benchmark |
+| `product-team-plan` | Team and resource plan — people and AI agents per stage, company structure, roles, RASCI, gaps |
+| `product-resources-plan` | Time, people, infrastructure and services → costs and revenue in three scenarios, money needed and the break-even month (≤ 36 months) |
+| `product-new-idea` | Talks an idea through, checks duplicates and requirements, proposes RICE, files it in Ideas |
+| `product-answer-questions` | Goes through open Product Questions with the PO, records answers, decisions, requirement versions |
+| `product-custdev` | Analyses a customer interview transcript, files research, CRM, feature requests, questions and ideas |
+| `product-review` | Product review and acceptance — sorts remarks into accepted / bug / idea / requirement / question |
+
+The founder's start: `product-start` → `product-competitors` → `product-custdev` (problem interviews, before building) → `product-team-plan` → `product-resources-plan`.
+
+Where the work continues into development (`startup-dev`) or the running product (`startup-product-ops`), the
+skills hand off to those plugins if installed; otherwise they leave the record in Notion in the right status.
+Those plugins are the full version — contact the author for access.
+
+## Install
+
+```
+/plugin marketplace add cthtuf/startup-skills
+/plugin install startup@startup-skills
+/plugin install startup-product@startup-skills
+```
+Install at the project level (in the product's folder): one session — one product. `startup` (base) is required by every role plugin.
+
+## Forking
+
+To fork this repository for your product or sync a fork with upstream — follow [FORKING.md](FORKING.md).
+
+## License
+
+[CC BY-NC 4.0](LICENSE) © Sergey Yarlov ([github.com/cthtuf](https://github.com/cthtuf)).
+Use and adapt it for your own startup, share it with credit — «Startup with AI Dev by Sergey Yarlov» with a link
+to this repository, and say what you changed. Selling it, or using it in a paid product or course, is not allowed
+without the author's permission.
