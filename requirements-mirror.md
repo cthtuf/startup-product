@@ -31,9 +31,6 @@ verified_by: [<repo>/e2e/cases/<case>.yaml]   # optional
 **Why:** <Rationale>
 ```
 
-`requirements/README.md` holds the index table (ID → title → status → domain → products); regenerate
-it in the same PR.
-
 ## Lifecycle = PR
 1. The skill creates or updates the Notion record (`Status = Proposed`) and opens a PR in `<docs repo>`
    on branch `req/<REQ-n>-<kebab-title>`:
