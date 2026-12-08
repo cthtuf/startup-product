@@ -22,12 +22,9 @@ Those plugins are the full version — contact the author for access.
 
 ## Install
 
-```
-/plugin marketplace add cthtuf/startup-skills
-/plugin install startup@startup-skills
-/plugin install startup-product@startup-skills
-```
-Install at the project level (in the product's folder): one session — one product. `startup` (base) is required by every role plugin.
+Do not install it by hand: install the base plugin `startup` and run its `setup-workstation` — it installs the
+plugins of your roles (`po` get `startup-product`) at the project level, in the product's folder: one session — one product.
+Steps for Claude Code and Codex — the [startup-skills README](https://github.com/cthtuf/startup-skills#install).
 
 ## Forking
 
