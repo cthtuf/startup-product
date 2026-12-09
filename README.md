@@ -22,7 +22,7 @@ version, QA case) live in [requirements-mirror.md](requirements-mirror.md) § «
 
 Where the work continues into development (`startup-dev`) or the running product (`startup-product-ops`), the
 skills hand off to those plugins if installed; otherwise they leave the record in Notion in the right status.
-Those plugins are the full version — contact the author for access.
+Those repositories are private — contact the author for access.
 
 ## Install
 

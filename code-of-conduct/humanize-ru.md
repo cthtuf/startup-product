@@ -2,7 +2,7 @@
 
 Russian-language prose that a **human reads** in our artifacts must sound as if a human
 wrote it, not as if a model generated it. The rule is single; the skills that write prose
-(full version: `dev-plan`, `dev-bugfix-plan`, `dev-bug-research`, `dev-bugfix-verify`, `dev-respond-review`, `dev-implement`,
+(`startup-dev`: `dev-plan`, `dev-bugfix-plan`, `dev-bug-research`, `dev-bugfix-verify`, `dev-respond-review`, `dev-implement`,
 `dev-design-with-figma`) point here and do NOT duplicate the details.
 
 ## What we humanize

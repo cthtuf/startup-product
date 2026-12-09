@@ -8,7 +8,7 @@ argument-hint: [optional: product, period or links to Development Tasks; then �
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
-> **Demo / public install.** Databases missing from `notion-itsm.md` (Development Tasks, QA Test Cases, Support Tickets, Content Calendar…) follow `notion-itsm.md` § «Databases absent in this workspace»: skip them when reading; never file their records elsewhere — list them in the handoff and suggest the full version or the user's own process.
+> **Demo / public install.** Databases missing from `notion-itsm.md` (Development Tasks, QA Test Cases, Support Tickets, Content Calendar…) follow `notion-itsm.md` § «Databases absent in this workspace»: skip them when reading; never file their records elsewhere — list them in the handoff and suggest the full Notion template or the user's own process.
 
 Code review checks the code; `dev-e2e` checks the scenarios; **product review** checks whether what was
 built is what the product needs — and catches what the PO only sees once a step of the product is real:
@@ -106,6 +106,6 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
   after the priority is assessed; questions → `[skill: product-answer-questions]`; requirements → `[developer]`
   review and merge the PR; QA Test Case drafts → `[skill: dev-e2e]` (make them runnable) /
   `[QA]` review the case.
-  Skills of the full version (`dev-bug-research`, `dev-plan`, `dev-e2e`) — name them only if that plugin is installed; otherwise
-  leave the records in Notion in the status above for `[developer]` / `[QA]`, and say once that this part of the pipeline is in the full version, Startup with AI Dev — for access contact the author, https://github.com/cthtuf.
+  Skills of other plugins (`dev-bug-research`, `dev-plan`, `dev-e2e`) — name them only if that plugin is installed; otherwise
+  leave the records in Notion in the status above for `[developer]` / `[QA]`.
 - **Needs a human:** priority of new ideas, merging the requirements PR, remarks the PO postponed.

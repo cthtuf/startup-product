@@ -8,7 +8,7 @@ argument-hint: [optional: the idea in one phrase or a link to a Feature Request 
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
-> **Demo / public install.** Databases missing from `notion-itsm.md` (Development Tasks, QA Test Cases, Support Tickets, Content Calendar…) follow `notion-itsm.md` § «Databases absent in this workspace»: skip them when reading; never file their records elsewhere — list them in the handoff and suggest the full version or the user's own process.
+> **Demo / public install.** Databases missing from `notion-itsm.md` (Development Tasks, QA Test Cases, Support Tickets, Content Calendar…) follow `notion-itsm.md` § «Databases absent in this workspace»: skip them when reading; never file their records elsewhere — list them in the handoff and suggest the full Notion template or the user's own process.
 
 Ideas used to appear only by typing into Notion — half-formed, duplicated, without the "why". This skill
 is the conversation that turns a thought into a good Idea record: clear problem, who benefits, how we
@@ -40,7 +40,7 @@ Do it before asking, so the questions include what the check found:
   or a **new product** altogether; components/repos when obvious (`components.md` of your docs repo, if there is one).
 - **Rules:** Active Product Requirements and Decision Log entries in the same domain and `Services`.
   A conflict is stated, not hidden ("contradicts REQ-12: …") and becomes a question in Step 3.
-- **Demand:** linked Feature Requests (`Requests count` where the property exists — no Support Tickets database means count the linked requests themselves) and Support Tickets (full version).
+- **Demand:** linked Feature Requests (`Requests count` where the property exists — no Support Tickets database means count the linked requests themselves) and Support Tickets (where that database exists).
 
 ## Step 3 — Ask and decide now
 Ask everything the record needs and the person has not said, plus every question from Step 2:
@@ -122,6 +122,6 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
 - **Next steps:** `[skill: product-monitor]` will include it in ranking; after the PO's decision, take it into work
   → `[skill: dev-plan]`; a new product → `[skill: product-start]`, then the technical-launch recipe from `extensions.md`, if any; questions →
   `[skill: product-answer-questions]` (deferred only).
-  Skills of the full version (`product-monitor`, `dev-plan`, the technical-launch recipe) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
-  the idea waits in Notion for `[PO]` ranking and `[developer]` planning / technical launch, and say once that this part of the pipeline is in the full version, Startup with AI Dev — for access contact the author, https://github.com/cthtuf.
+  Skills of other plugins (`product-monitor`, `dev-plan`, the technical-launch recipe) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
+  the idea waits in Notion for `[PO]` ranking and `[developer]` planning / technical launch.
 - **Needs a human:** priority (the PO's decision); merging the requirements mirror PR; answers to deferred questions.
