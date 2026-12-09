@@ -8,7 +8,7 @@ argument-hint: [optional: the idea in one phrase or a link to a Feature Request 
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
-> **Demo / public install.** Databases missing from `notion-itsm.md` (Development Tasks, QA Test Cases, Support Tickets, Content Calendar…) follow `notion-itsm.md` § «Databases absent in this workspace»: skip them when reading; never file their records elsewhere — list them in the handoff and suggest the full version or the user's own process.
+> **Demo / public install.** Databases missing from `notion-itsm.md` (Development Tasks, QA Test Cases, Support Tickets, Content Calendar…) follow `notion-itsm.md` § «Databases absent in this workspace»: skip them when reading; never file their records elsewhere — list them in the handoff and suggest the full Notion template or the user's own process.
 
 Ideas used to appear only by typing into Notion — half-formed, duplicated, without the "why". This skill
 is the conversation that turns a thought into a good Idea record: clear problem, who benefits, how we
@@ -40,7 +40,7 @@ Do it before asking, so the questions include what the check found:
   or a **new product** altogether; components/repos when obvious (`components.md` of your docs repo, if there is one).
 - **Rules:** Active Product Requirements and Decision Log entries in the same domain and `Services`.
   A conflict is stated, not hidden ("contradicts REQ-12: …") and becomes a question in Step 3.
-- **Demand:** linked Feature Requests (`Requests count` where the property exists — no Support Tickets database means count the linked requests themselves) and Support Tickets (full version).
+- **Demand:** linked Feature Requests (`Requests count` where the property exists — no Support Tickets database means count the linked requests themselves) and Support Tickets (where that database exists).
 
 ## Step 3 — Ask and decide now
 Ask everything the record needs and the person has not said, plus every question from Step 2:
@@ -61,7 +61,7 @@ How:
 - Every option set includes **"Defer — someone else will answer"**. Only that answer, with who will answer
   (PO, customer, developer, data), turns the question into a Product Question in Step 5. "Don't know"
   without a person to ask → the record says "to be found out" and the metric/RICE reflects it; never invent numbers.
-- Each answer is classified as in `product-answer-questions` Step 4: **Answer** (only this idea),
+- Each answer is classified per `requirements-mirror.md` § «Recording an answer»: **Answer** (only this idea),
   **Decision** (changes how the product behaves → Decision Log) or **Requirement change** (a new binding
   rule or a change of an Active one → Product Requirements). Propose the class; the person can override it.
 
@@ -86,7 +86,7 @@ Ask once via `AskUserQuestion`: "Write" / "Edit". Then:
 1. **Ideas**: new record (or a comment on the matched one) — name, the draft as the page body with a
    section "Decisions" (each question, the answer, who decided, today's date), RICE fields, `From` = the
    person, links to Feature Requests (+ their Ideas relation) and Support Tickets.
-2. **Decisions and requirements** from Step 3 — exactly as `product-answer-questions` Step 5.1–5.2:
+2. **Decisions and requirements** from Step 3 — exactly as `requirements-mirror.md` § «Recording an answer»:
    Decision Log entry (Decision Maker = the person), requirement as a new `Proposed` record (a change of an
    Active one → `Supersedes`), QA Test Case draft, one mirror PR in `<docs repo>` per `requirements-mirror.md`
    with `Mirror PR` filled and the `proposed` norm records (and «Norm records to review» on a new version).
@@ -122,6 +122,6 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
 - **Next steps:** `[skill: product-monitor]` will include it in ranking; after the PO's decision, take it into work
   → `[skill: dev-plan]`; a new product → `[skill: product-start]`, then the technical-launch recipe from `extensions.md`, if any; questions →
   `[skill: product-answer-questions]` (deferred only).
-  Skills of the full version (`product-monitor`, `dev-plan`, the technical-launch recipe) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
-  the idea waits in Notion for `[PO]` ranking and `[developer]` planning / technical launch, and say once that this part of the pipeline is in the full version, Startup with AI Dev — for access contact the author, https://github.com/cthtuf.
+  Skills of other plugins (`product-monitor`, `dev-plan`, the technical-launch recipe) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
+  the idea waits in Notion for `[PO]` ranking and `[developer]` planning / technical launch.
 - **Needs a human:** priority (the PO's decision); merging the requirements mirror PR; answers to deferred questions.

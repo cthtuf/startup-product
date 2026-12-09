@@ -50,8 +50,8 @@ needs; add a missing one only with a reason. Per role:
 - `Required Skills` — qualification: hard skills, domain knowledge, seniority; what can be learned on the job;
 - `Performed by` and `Agent skills` — which plugin skills / monitors carry the routine of the role
   (`support-triage`, `support-monitor`, `infra-monitor`, `infra-incident`, `dev-plan`, `dev-implement`,
-  `product-monitor`, `marketing-monitor`, `security-monitor`, `handle-meeting-notes` …; all but `product-*`
-  and `handle-meeting-notes` are from the full version, Startup with AI Dev — mark them so in the table), and what stays
+  `product-monitor`, `marketing-monitor`, `security-monitor`, `handle-meeting-notes` …; name the plugin of each
+  in the table: `startup`, `startup-product`, `startup-product-ops`, `startup-dev` or `startup-ops`), and what stays
   human: approvals, prod changes, customer promises, hiring, money. `Agent` alone only for roles whose
   work is fully routine and reversible; everything else is `Human + Agent`. Approval and accountability
   are always a person.
@@ -104,6 +104,6 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
   (no competitor prices yet → `[skill: product-competitors]` first); close the nearest stage's gaps `[founder]`; enable the roles' agent skills —
   monitors via `setup` `[you]`; new ideas → `[skill: product-new-idea]`; technical launch →
   the recipe skill from `extensions.md` § Recipes, if there is one (otherwise `[developer]`).
-  Skills of the full version (the technical-launch recipe and the monitors) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
-  the roles' agent skills stay a plan on the team page and the technical launch is `[developer]`'s, and say once that this part of the pipeline is in the full version, Startup with AI Dev — for access contact the author, https://github.com/cthtuf.
+  Skills of other plugins (the technical-launch recipe and the monitors) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
+  the roles' agent skills stay a plan on the team page and the technical launch is `[developer]`'s.
 - **Needs a human:** hiring and assignments, who is Accountable; the budget is planned in `product-resources-plan`.

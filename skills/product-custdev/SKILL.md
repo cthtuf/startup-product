@@ -10,7 +10,7 @@ argument-hint: <transcript file | Notion meeting note link> [interview goal / hy
 
 A custdev conversation holds more than its notes: how the customer works today, what hurts and what it costs,
 who buys and how, what we promised. This skill turns one transcript into linked records so the evidence reaches
-ranking (`product-monitor`, full version), answers (`product-answer-questions`), the deal (CRM) and the next meeting.
+ranking (`product-monitor`), answers (`product-answer-questions`), the deal (CRM) and the next meeting.
 
 What to read when reasoning — `notion-itsm.md` § «Reading map by role», row `product-*`.
 
@@ -157,6 +157,6 @@ End with the handoff block per `handoff.md`, in the content language:
   `[skill: product-resources-plan]` (it takes the price signals from User Research); mostly *not confirmed* → back to
   The Product with `[skill: product-start]` — change the problem or the audience before building.
 - **Next steps:** `[you]` the next meeting with these questions; `[skill: product-answer-questions]` — the
-  questions, incl. partner borders; `[skill: product-monitor]` counts demand and `Interviews` in ranking (full version; without it — `[PO]` re-ranks by hand);
+  questions, incl. partner borders; `[skill: product-monitor]` counts demand and `Interviews` in ranking (without it — `[PO]` re-ranks by hand);
   `[you]` fill in the official facts page if the check could not run.
 - **Needs a human:** answers to the questions, Idea priority, spelling of [?] names.
