@@ -104,8 +104,8 @@ Automatic transcripts garble names, numbers and terms. These rules come before a
 **RICE** (Ideas): Reach — share of the product's target organisations (the segment, not users); state the base
 in the reason line. Impact — the schema's 0.25–3 scale. Confidence — **not above 30 %** while the evidence is
 one interview; an existing Idea's Confidence is revisited by `product-monitor`, not here. Estimated Effort —
-agent sessions (the schema's scale); a rough person-weeks figure may follow in the reason line. Priority is a
-formula — never set it.
+agent sessions (the schema's scale); a rough person-weeks figure may follow in the reason line.
+Priority is the founder's manual override — never set it; the ranking is the `Calculated Priority Index` formula.
 
 ## Step 6 — Plan for confirmation
 Show in chat, write nothing yet:

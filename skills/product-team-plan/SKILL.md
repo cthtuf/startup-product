@@ -8,7 +8,7 @@ argument-hint: [optional: --stage MVP|Launch|Growth|Scale] — without an argume
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
-After `product-start` the founder knows *what* to build. This skill answers *with whom*: which roles the
+After `product-start` and `product-new-idea` the founder knows *what* to build. This skill answers *with whom*: which roles the
 product needs, at which stage, what each one does and must know, and which part of it the agent skills of
 this plugin take over. The result is the Team, Roles and Responsibilities page filled from the product, not
 from the generic template, and a clear list of gaps — the founder's resource plan.
