@@ -8,7 +8,7 @@ history and review. Every skill that creates, supersedes or deprecates a require
 ## Recording an answer: class, decision, requirement
 
 One procedure for every skill that turns a person's answer into product knowledge (`product-new-idea`,
-`product-custdev`, `product-review`, and `product-answer-questions` of the full version). Nothing is written
+`product-custdev`, `product-review`, `product-answer-questions`). Nothing is written
 before the decision maker confirmed the answer in this session.
 
 **Class** — propose it; the person can override it:
@@ -33,7 +33,7 @@ before the decision maker confirmed the answer in this session.
    whose `basis` cites the superseded REQ go into the PR body under «Norm records to review».
 3. **QA Test Case** — for each new requirement with empty `Verified by`, at creation and again when it becomes
    Active: `Status = Draft`, the scenario in words (preconditions, steps, expected result citing the
-   Statement), linked via `Verified by`. Shown together with the Statement; `dev-e2e` (full version) later
+   Statement), linked via `Verified by`. Shown together with the Statement; `dev-e2e` later
    makes it runnable.
 
 If the person is not the PO, the requirement becomes Active only after the PO approves the mirror PR — say so

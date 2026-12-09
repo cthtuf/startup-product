@@ -122,6 +122,6 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
 - **Next steps:** `[skill: product-monitor]` will include it in ranking; after the PO's decision, take it into work
   → `[skill: dev-plan]`; a new product → `[skill: product-start]`, then the technical-launch recipe from `extensions.md`, if any; questions →
   `[skill: product-answer-questions]` (deferred only).
-  Skills of the full version (`product-monitor`, `dev-plan`, `product-answer-questions`, the technical-launch recipe) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
-  the idea waits in Notion for `[PO]` ranking and answers and `[developer]` planning / technical launch, and say once that this part of the pipeline is in the full version, Startup with AI Dev — for access contact the author, https://github.com/cthtuf.
+  Skills of the full version (`product-monitor`, `dev-plan`, the technical-launch recipe) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
+  the idea waits in Notion for `[PO]` ranking and `[developer]` planning / technical launch, and say once that this part of the pipeline is in the full version, Startup with AI Dev — for access contact the author, https://github.com/cthtuf.
 - **Needs a human:** priority (the PO's decision); merging the requirements mirror PR; answers to deferred questions.

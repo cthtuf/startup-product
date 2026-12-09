@@ -110,8 +110,7 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
 - **Artifacts:** Resources & Financial Plan (full link), Product Questions for missing assumptions, changes to
   The Product.
 - **Send:** to co-founders and advisers — the bottom line and the assumptions (copy-ready text).
-- **Next steps:** answer the open assumptions → `[skill: product-answer-questions]` (full version; without it — `[founder]`
-  answers the Product Questions in Notion), then
+- **Next steps:** answer the open assumptions → `[skill: product-answer-questions]`, then
   `product-resources-plan --refresh`; the cheapest lever → `[skill: product-new-idea]` or a scope cut in Ideas
   `[founder]`; prices changed → `[skill: product-competitors]` `--refresh`.
 - **Needs a human:** the price, the funding decision, hiring.

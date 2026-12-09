@@ -106,6 +106,6 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
   after the priority is assessed; questions → `[skill: product-answer-questions]`; requirements → `[developer]`
   review and merge the PR; QA Test Case drafts → `[skill: dev-e2e]` (make them runnable) /
   `[QA]` review the case.
-  Skills of the full version (`dev-bug-research`, `dev-plan`, `dev-e2e`, `product-answer-questions`) — name them only if that plugin is installed; otherwise
-  leave the records in Notion in the status above for `[developer]` / `[QA]` / `[PO]`, and say once that this part of the pipeline is in the full version, Startup with AI Dev — for access contact the author, https://github.com/cthtuf.
+  Skills of the full version (`dev-bug-research`, `dev-plan`, `dev-e2e`) — name them only if that plugin is installed; otherwise
+  leave the records in Notion in the status above for `[developer]` / `[QA]`, and say once that this part of the pipeline is in the full version, Startup with AI Dev — for access contact the author, https://github.com/cthtuf.
 - **Needs a human:** priority of new ideas, merging the requirements PR, remarks the PO postponed.
