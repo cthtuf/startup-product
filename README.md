@@ -6,14 +6,14 @@ Product skills of **Startup with AI Dev** for founders and product owners. Part 
 | Skill | What it does |
 |---|---|
 | `product-start` | Starting point: fills «The Product» and «Vision & Strategy» in Notion through questions, extracts ideas |
+| `product-new-idea` | Talks an idea through, checks duplicates and requirements, proposes RICE, files it in Ideas |
 | `product-competitors` | Finds competitors on the web, their features and prices, fills Competitive Analysis and a price benchmark |
+| `product-custdev` | Analyses a customer interview transcript, files research, CRM, feature requests, questions and ideas |
 | `product-team-plan` | Team and resource plan — people and AI agents per stage, company structure, roles, RASCI, gaps |
 | `product-resources-plan` | Time, people, infrastructure and services → costs and revenue in three scenarios, money needed and the break-even month (≤ 36 months) |
-| `product-new-idea` | Talks an idea through, checks duplicates and requirements, proposes RICE, files it in Ideas |
-| `product-custdev` | Analyses a customer interview transcript, files research, CRM, feature requests, questions and ideas |
 | `product-review` | Product review and acceptance — sorts remarks into accepted / bug / idea / requirement / question |
 
-The founder's start: `product-start` → `product-competitors` → `product-custdev` (problem interviews, before building) → `product-team-plan` → `product-resources-plan`.
+The founder's start: `product-start` → `product-new-idea` → `product-competitors` → `product-custdev` (problem interviews, before building) → `product-team-plan` → `product-resources-plan`.
 Together they take an idea to a verdict — is it worth doing, with whom, for how much money and when it pays back.
 
 Answering open Product Questions once the product is in development (`product-answer-questions`) is part of

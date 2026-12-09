@@ -10,7 +10,7 @@ argument-hint: [optional: competitor names or URLs to include; --refresh to re-c
 
 > **Demo / public install.** Databases missing from `notion-itsm.md` follow `notion-itsm.md` § «Databases absent in this workspace».
 
-After `product-start` the founder knows *what* to build. This skill answers *against whom* and *for how much*:
+After `product-start` and `product-new-idea` the founder knows *what* to build. This skill answers *against whom* and *for how much*:
 who already solves the same problem, how they position themselves, and what customers pay them. The price
 range it finds is the input `product-resources-plan` needs to set a subscription price and estimate payback.
 Run it again whenever the market moves (`--refresh`).

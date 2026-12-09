@@ -10,7 +10,7 @@ argument-hint: [optional: --currency USD|EUR|RUB …; --refresh to recalculate a
 
 > **Demo / public install.** Databases missing from `notion-itsm.md` follow `notion-itsm.md` § «Databases absent in this workspace».
 
-The last step of the founder's start: `product-start` (what) → `product-competitors` (against whom, for how
+The last step of the founder's start: `product-start` (what) → `product-new-idea` (which ideas, in what scope) → `product-competitors` (against whom, for how
 much) → `product-custdev` (does anyone need it, at what price) → `product-team-plan` (with whom) → **this skill (with what money and how long)**. It turns the team
 plan, the product scope and the price benchmark into: how many months to MVP and to launch, what it costs per
 month, when revenue covers costs, and how much money is needed until then — in three scenarios, with every
@@ -77,8 +77,15 @@ break-even or 36 months:
 Do the arithmetic with a script (Python / a spreadsheet formula), not in the head; show totals rounded to
 meaningful precision.
 
+Then the **verdict**, from the base and optimistic scenarios — exactly one of:
+- **Viable in the base scenario** — break-even within 36 months in the base scenario;
+- **Viable only in the optimistic scenario** — break-even within 36 months only there;
+- **No break-even within 36 months** — in none of the scenarios.
+Add the 3–5 assumptions the verdict depends on most (from the sensitivity in Step 5).
+
 ## Step 5 — Draft and confirm
 Show:
+0. **Verdict** — first line, with the assumptions it depends on.
 1. **Bottom line** — per scenario: months to MVP / launch, break-even month, money needed, year-1 costs and
    revenue.
 2. **Assumptions** — table: assumption → value → source (founder / benchmark link / typical range) → how
@@ -90,7 +97,7 @@ Show:
 Ask once: "Write" / "Edit assumptions" (recalculate) / "Edit text".
 
 ## Step 6 — Write
-- Company Overview → **Resources & Financial Plan** page: replace its body with the plan (bottom line on top,
+- Company Overview → **Resources & Financial Plan** page: replace its body with the plan (verdict first, then bottom line,
   then assumptions, resources, tables per scenario, risks), header «product-resources-plan <date>». The
   previous version goes into a toggle «Previous plan <date>» — never lost.
 - The Product → «Investment Information»: offer (separately confirmed) the money needed and break-even of the
@@ -100,6 +107,7 @@ Ask once: "Write" / "Edit assumptions" (recalculate) / "Edit text".
 
 ## Guardrails
 - Never present the model as a forecast or advice to invest; it is a decision aid with stated assumptions.
+  The verdict is the model's conclusion under those assumptions, not a recommendation.
 - Never invent salaries, prices or growth: a value without the founder's word or a source is not used — it
   becomes a question.
 - No personal data: roles, not named people's salaries.
@@ -110,7 +118,13 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
 - **Artifacts:** Resources & Financial Plan (full link), Product Questions for missing assumptions, changes to
   The Product.
 - **Send:** to co-founders and advisers — the bottom line and the assumptions (copy-ready text).
-- **Next steps:** answer the open assumptions → `[skill: product-answer-questions]`, then
+- **Next steps by verdict:** viable in the base scenario → verify the riskiest assumptions (Product Questions
+  above), share the plan with co-founders or investors `[founder]`, then build; viable only in the optimistic
+  scenario → a lever from «Risks and levers» (smaller MVP, an agent instead of a hire, an earlier paid pilot):
+  change the scope with `[skill: product-new-idea]` and rerun this skill; no break-even within 36 months → more
+  interviews `[skill: product-custdev]` (price and segment are the usual cause), a pivot in
+  `[skill: product-start]`, or stop — record go / pivot / stop in the Decision Log `[founder]`.
+- **Then:** answer the open assumptions → `[skill: product-answer-questions]`, then
   `product-resources-plan --refresh`; the cheapest lever → `[skill: product-new-idea]` or a scope cut in Ideas
   `[founder]`; prices changed → `[skill: product-competitors]` `--refresh`.
 - **Needs a human:** the price, the funding decision, hiring.

@@ -79,7 +79,7 @@ Requirements to record: <exact Statement text of new and superseding requirement
 Deferred: <question → who will answer> (or "none")
 ```
 RICE: Reach/Impact/Confidence/Estimated Effort only, with a one-line reason each; Confidence low when
-evidence is thin. Priority is a formula — never set it.
+evidence is thin. Priority is the founder's manual override — never set it; the ranking is the `Calculated Priority Index` formula.
 
 ## Step 5 — Confirm and write
 Ask once via `AskUserQuestion`: "Write" / "Edit". Then:
@@ -90,7 +90,7 @@ Ask once via `AskUserQuestion`: "Write" / "Edit". Then:
    Decision Log entry (Decision Maker = the person), requirement as a new `Proposed` record (a change of an
    Active one → `Supersedes`), QA Test Case draft, one mirror PR in `<docs repo>` per `requirements-mirror.md`
    with `Mirror PR` filled and the `proposed` norm records (and «Norm records to review» on a new version).
-   Link the Idea to them (`Requirements`, and the decision link in "Decisions"). If the person is not the PO,
+   Link the Idea to them (`Product Requirement Documents`, and the decision link in "Decisions"). If the person is not the PO,
    say in the handoff that the requirement becomes Active only after the PO approves the mirror PR.
 3. **New service** (only if Step 2 said so, and the person confirmed): a **Service Catalog** record —
    Name, Description (what it does, for whom), `Service Status = In development`, `Importance` (person's call),
@@ -112,7 +112,7 @@ No personal data or customer names in the Idea — "customer from ticket #N" and
 - Do not plan or estimate in detail here — that is `dev-plan`.
 - Do not file a Product Question for something the person can answer in this conversation — ask it.
 - Never rewrite an Active requirement in place — supersede it (`notion-itsm.md`).
-- A Service Catalog record is created only for a confirmed new service, as Planning.
+- A Service Catalog record is created only for a confirmed new service, as `In development`.
 
 ## What's next — mandatory handoff
 Finish with a **"What's next"** block per the `handoff.md` canon:
