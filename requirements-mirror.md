@@ -63,7 +63,8 @@ Format, profiles and lifecycle: `spec/README.md` of `<docs repo>`.
 - **New version of a requirement.** List the records whose `basis` cites the superseded REQ
   (`grep -rnw "req: REQ-<old>" spec/`, whole words: `REQ-2` is not `REQ-24`) in the PR body under
   **«Norm records to review»**, with their status and the services that bind them (the `records` of the REQ's
-  row in `spec/<product>/matrix.<service>.json`). The PR does not edit them: an `active` record's `definition` changes only by a human decision,
+  row in each bound service's `spec/matrix.json` — services whose `spec-binding.yaml` names this docs repo; the matrix
+  lives in the service repo). The PR does not edit them: an `active` record's `definition` changes only by a human decision,
   as a superseding record.
 - Run `spec-check norm --docs .` (`tools/spec-check` of `<docs repo>`) before pushing; CI runs it too.
 
