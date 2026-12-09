@@ -5,6 +5,40 @@ Product Requirements are **written** by the Product Owner in Notion (database in
 Notion is the only copy, see `notion-itsm.md` § «Databases absent in this workspace»), with
 history and review. Every skill that creates, supersedes or deprecates a requirement follows this file.
 
+## Recording an answer: class, decision, requirement
+
+One procedure for every skill that turns a person's answer into product knowledge (`product-new-idea`,
+`product-custdev`, `product-review`, and `product-answer-questions` of the full version). Nothing is written
+before the decision maker confirmed the answer in this session.
+
+**Class** — propose it; the person can override it:
+- **Clarification** (Answer) — explains the existing intent, changes nothing for future work → the answer only.
+- **Decision** — changes or fixes how the product behaves for all future work → also a Decision Log entry.
+- **Requirement change** — adds a binding rule or changes an Active one → also a requirement record.
+
+**Write, in this order:**
+1. **Decision Log** (Decision): title = the decision in one line; Status Approved; Date today; Decision
+   Maker(s) = the person who decided; Category; body — context, the chosen option, rejected alternatives and
+   why. Link `Product Questions` to the question, if there is one.
+2. **Product Requirements** (Requirement change):
+   - new rule → new record, `Status = Proposed`, Statement in MUST form, Rationale, Domain, `Services` (empty =
+     whole product), `Decisions` = the entry from 1, `Questions` = the question, if any;
+   - change of an Active rule → **new record** with `Supersedes` = the old one; the old one becomes
+     `Superseded` after the mirror PR is merged. Never rewrite an Active requirement in place — plans and PRs
+     cite its ID.
+   Show the exact Statement text before creating it. Open the mirror PR in `<docs repo>` per this file — one PR
+   for all requirement changes of a session is fine; the requirement becomes Active when it is merged. In the
+   same flow: `Mirror PR` on every record the PR adds or flips; `proposed` norm records in the same PR when the
+   answer defines observable computed or behavioural rules (§ Norm records); on a new version, the norm records
+   whose `basis` cites the superseded REQ go into the PR body under «Norm records to review».
+3. **QA Test Case** — for each new requirement with empty `Verified by`, at creation and again when it becomes
+   Active: `Status = Draft`, the scenario in words (preconditions, steps, expected result citing the
+   Statement), linked via `Verified by`. Shown together with the Statement; `dev-e2e` (full version) later
+   makes it runnable.
+
+If the person is not the PO, the requirement becomes Active only after the PO approves the mirror PR — say so
+in the handoff.
+
 ## Layout
 `requirements/<product>/REQ-<n>.md` — one file per requirement (`<product>` = `all` for
 platform-wide ones, otherwise the fork/product slug from `components.md`). One file per requirement keeps
