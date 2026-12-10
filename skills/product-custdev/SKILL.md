@@ -8,6 +8,8 @@ argument-hint: <transcript file | Notion meeting note link> [interview goal / hy
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
+> **Project config.** `notion-itsm.md` and `extensions.md` below are this project's files, found by `config.md` (plugin root) — usually `.startup/` of the project folder, written by `/startup:setup`. No map → stop before touching Notion and send the person to `/startup:setup`. IDs come only from the map, never from a search by name.
+
 A custdev conversation holds more than its notes: how the customer works today, what hurts and what it costs,
 who buys and how, what we promised. This skill turns one transcript into linked records so the evidence reaches
 ranking (`product-monitor`), answers (`product-answer-questions`), the deal (CRM) and the next meeting.

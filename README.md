@@ -26,8 +26,9 @@ Those repositories are private — contact the author for access.
 
 ## Install
 
-Do not install it by hand: install the base plugin `startup` and run its `setup-workstation` — it installs the
-plugins of your roles (`po` get `startup-product`) at the project level, in the product's folder: one session — one product.
+Install the base plugin `startup` and run its `setup` in a project folder with the link to your duplicate of the
+Notion template: it installs `startup-product` and saves the map of your duplicate to `.startup/` of that folder
+(`config.md`). One install serves any number of projects — one folder and one duplicate each.
 Steps for Claude Code and Codex — the [startup-skills README](https://github.com/cthtuf/startup-skills#install).
 
 ## Forking
