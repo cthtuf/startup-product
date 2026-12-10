@@ -126,4 +126,5 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
   `[skill: product-answer-questions]` (deferred only).
   Skills of other plugins (`product-monitor`, `dev-plan`, the technical-launch recipe) — name them only if that plugin is installed (the recipe — only if its `extensions.md` has it); otherwise
   the idea waits in Notion for `[PO]` ranking and `[developer]` planning / technical launch.
-- **Needs a human:** priority (the PO's decision); merging the requirements mirror PR; answers to deferred questions.
+- **Needs a human:** priority (the PO's decision); the requirements mirror PR only if it still waits (a reviewer, the
+  PO's approval — `requirements-mirror.md` § Lifecycle, step 3); answers to deferred questions.

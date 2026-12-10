@@ -105,9 +105,11 @@ Finish with a **"What's next"** block per the `handoff.md` canon:
 - **Send:** bugs — to QA/the developer; new ideas — to the prioritisation queue; the requirements PR — to
   developers for review.
 - **Next steps:** bugs → `[skill: dev-bug-research]`; polish and new ideas → `[skill: dev-plan]`
-  after the priority is assessed; questions → `[skill: product-answer-questions]`; requirements → `[developer]`
-  review and merge the PR; QA Test Case drafts → `[skill: dev-e2e]` (make them runnable) /
+  after the priority is assessed; questions → `[skill: product-answer-questions]`; the requirements PR
+  is merged in this session once the checks pass and the bot approves (`requirements-mirror.md` § Lifecycle,
+  step 3); if it still waits → `[developer]` / `[PO]` review it; QA Test Case drafts → `[skill: dev-e2e]` (make them runnable) /
   `[QA]` review the case.
   Skills of other plugins (`dev-bug-research`, `dev-plan`, `dev-e2e`) — name them only if that plugin is installed; otherwise
   leave the records in Notion in the status above for `[developer]` / `[QA]`.
-- **Needs a human:** priority of new ideas, merging the requirements PR, remarks the PO postponed.
+- **Needs a human:** priority of new ideas, the requirements PR only if it still waits (`requirements-mirror.md`
+  § Lifecycle, step 3), remarks the PO postponed.
