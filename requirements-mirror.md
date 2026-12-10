@@ -27,7 +27,8 @@ before the decision maker confirmed the answer in this session.
      `Superseded` after the mirror PR is merged. Never rewrite an Active requirement in place — plans and PRs
      cite its ID.
    Show the exact Statement text before creating it. Open the mirror PR in `<docs repo>` per this file — one PR
-   for all requirement changes of a session is fine; the requirement becomes Active when it is merged. In the
+   for all requirement changes of a session is fine; the skill sees it through to the merge (§ Lifecycle, step
+   3), and the requirement becomes Active when it is merged. In the
    same flow: `Mirror PR` on every record the PR adds or flips; `proposed` norm records in the same PR when the
    answer defines observable computed or behavioural rules (§ Norm records); on a new version, the norm records
    whose `basis` cites the superseded REQ go into the PR body under «Norm records to review».
@@ -76,13 +77,31 @@ verified_by: [<repo>/e2e/cases/<case>.yaml]   # optional
    and "What this changes for development" (one line on which code/plans are affected).
 2. **Right after opening the PR, put its URL into the record's `Mirror PR` property** (each record the PR
    adds or flips). The skill that opens the PR fills it; nobody ticks it by hand.
-3. Developers review feasibility in the PR; the Product Owner keeps the final say on the wording, which
-   is changed in Notion first and re-synced into the PR.
-4. **Merge = activation.** After the merge set the Notion record `Status = Active` (and the superseded one
-   to `Superseded`) — `dev-implement`/`dev-plan`/`dev-self-review` treat only merged files as binding. A plan
+3. **See the PR through to the merge, in the same session.** A `req:` PR is not left hanging:
+   - **Wait for the review.** The PR's checks and the review of its **current head commit** by the review bot
+     (`notion-itsm.md` § Scope `review bot`; none → the reviews the repository requires). GitHub:
+     `gh pr checks <n> -R <docs repo> --watch`, then `gh pr view <n> -R <docs repo> --json
+     reviewDecision,mergeStateStatus,reviews,comments`; Forgejo: `forge` of the dev or product-ops plugin when
+     installed, else the PR's page. Look every minute or two, up to 30 minutes; tell the person once what you
+     wait for.
+   - **Comments or changes requested** → go through each one. The wording or meaning of the rule is the
+     Product Owner's: ask in this session (or name who decides), change the Statement in Notion first, then
+     re-sync the file. Form (front matter, layout, norm records, «Norm records to review», a failing
+     `spec-check`) → fix it in the PR. A remark you disagree with → reply in the PR with the reason. Push, answer
+     each comment, wait again. At most 3 rounds; then stop and hand the open points to a human.
+   - **Merge** when all hold: the checks passed; the review bot approved the head commit (or
+     `reviewDecision = APPROVED`); no change request of a person is open; the PR is mergeable; the PO approved
+     the rule — the person in this session is the PO, or the PO approved the PR (§ Recording an answer).
+     `gh pr merge <n> -R <docs repo> --merge --delete-branch` (Forgejo: `forge`; without it the person merges on
+     the PR page). Never merge over a failing check or an open change request, never with admin rights.
+   - **No verdict within the wait** (the bot is silent, a person must review, the PO has not approved) → do not
+     merge; say the PR waits and for whom. `product-monitor` sees it through on its next pass (its
+     requirements sync step).
+4. **Merge = activation.** Right after the merge set the Notion record `Status = Active` (and the superseded
+   one to `Superseded`) — `dev-implement`/`dev-plan`/`dev-self-review` treat only merged files as binding. A plan
    that lists the REQ in its header cannot merge before this PR: the reviewer bot blocks it (plan merge gate,
    `plans/README.md` of `<docs repo>`), so a plan waiting on a requirement means its `req:` PR is next to merge.
-5. Name the PR in the handoff.
+5. Name the PR and its outcome in the handoff: merged (and the records activated), or waiting — for whom.
 
 **Sync invariant.** A Notion requirement with `Status = Active` has a filled `Mirror PR`, and its file is
 on the default branch of `<docs repo>`. Empty `Mirror PR` on an Active record = not synced:
