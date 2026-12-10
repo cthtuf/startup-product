@@ -8,7 +8,7 @@ argument-hint: [optional: competitor names or URLs to include; --refresh to re-c
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
-> **Project config.** `notion-itsm.md` and `extensions.md` below are this project's files, found by `config.md` (plugin root) — usually `.startup/` of the project folder, written by `/<base>:setup`. No map → stop before touching Notion and send the person to `/<base>:setup`. IDs come only from the map, never from a search by name.
+> **Project config.** `notion-itsm.md` and `extensions.md` below are this project's files, in the folder the session's `project config:` line names — `.startup/` of the project folder, written by `/<base>:setup` (`config.md` § Session line: no new search, each file read once per session; no such line → `config.md` § Lookup, plugin root). No map → stop before touching Notion and send the person to `/<base>:setup`. IDs come only from the map, never from a search by name.
 
 > **Demo / public install.** Databases missing from `notion-itsm.md` follow `notion-itsm.md` § «Databases absent in this workspace».
 
