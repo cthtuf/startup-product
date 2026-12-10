@@ -4,7 +4,7 @@ Instructions for a person or an agent asked to fork this repository for a produc
 
 ## Create a fork
 
-> **No fork needed to use the skills.** Install the plugins once and run `/startup:setup` in a folder per project:
+> **No fork needed to use the skills.** Install the plugins once and run `/<base>:setup` in a folder per project:
 > it links the folder to any duplicate of the Notion template (`config.md`). Fork when the product needs its own
 > command prefix, its own skills (§ Recipes), the private plugins under its own organization, or its own pace of
 > upstream changes.
