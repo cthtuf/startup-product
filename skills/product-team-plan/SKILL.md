@@ -8,7 +8,7 @@ argument-hint: [optional: --stage MVP|Launch|Growth|Scale] — without an argume
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
-> **Project config.** `notion-itsm.md` and `extensions.md` below are this project's files, found by `config.md` (plugin root) — usually `.startup/` of the project folder, written by `/startup:setup`. No map → stop before touching Notion and send the person to `/startup:setup`. IDs come only from the map, never from a search by name.
+> **Project config.** `notion-itsm.md` and `extensions.md` below are this project's files, found by `config.md` (plugin root) — usually `.startup/` of the project folder, written by `/<base>:setup`. No map → stop before touching Notion and send the person to `/<base>:setup`. IDs come only from the map, never from a search by name.
 
 After `product-start` and `product-new-idea` the founder knows *what* to build. This skill answers *with whom*: which roles the
 product needs, at which stage, what each one does and must know, and which part of it the agent skills of
@@ -53,7 +53,8 @@ needs; add a missing one only with a reason. Per role:
 - `Performed by` and `Agent skills` — which plugin skills / monitors carry the routine of the role
   (`support-triage`, `support-monitor`, `infra-monitor`, `infra-incident`, `dev-plan`, `dev-implement`,
   `product-monitor`, `marketing-monitor`, `security-monitor`, `handle-meeting-notes` …; name the plugin of each
-  in the table: `startup`, `startup-product`, `startup-product-ops`, `startup-dev` or `startup-ops`), and what stays
+  in the table by its installed name — `<base>`, `<base>-product`, `<base>-product-ops`, `<base>-dev` or
+  `<base>-ops` (`config.md` § Plugin names), and what stays
   human: approvals, prod changes, customer promises, hiring, money. `Agent` alone only for roles whose
   work is fully routine and reversible; everything else is `Human + Agent`. Approval and accountability
   are always a person.
