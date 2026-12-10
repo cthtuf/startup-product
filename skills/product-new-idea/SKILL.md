@@ -8,6 +8,8 @@ argument-hint: [optional: the idea in one phrase or a link to a Feature Request 
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
+> **Project config.** `notion-itsm.md` and `extensions.md` below are this project's files, found by `config.md` (plugin root) — usually `.startup/` of the project folder, written by `/startup:setup`. No map → stop before touching Notion and send the person to `/startup:setup`. IDs come only from the map, never from a search by name.
+
 > **Demo / public install.** Databases missing from `notion-itsm.md` (Development Tasks, QA Test Cases, Support Tickets, Content Calendar…) follow `notion-itsm.md` § «Databases absent in this workspace»: skip them when reading; never file their records elsewhere — list them in the handoff and suggest the full Notion template or the user's own process.
 
 Ideas used to appear only by typing into Notion — half-formed, duplicated, without the "why". This skill
@@ -20,7 +22,7 @@ What to read when reasoning — `notion-itsm.md` § «Reading map by role», row
 **Product Tasks.** When a decision needs work before it can be made (research, numbers, interviews, a competitor check), propose a Product Task (`Idea`, `Product Questions`, `Assign` = PO, `Deadline`) instead of guessing; its `Result` later goes into the Answer or the Idea.
 
 **The person decides; the agent asks, checks and drafts.** Nothing is written before the person confirms
-the draft (Step 5). Databases — `notion-itsm.md` (product fork of the template).
+the draft (Step 5). Databases — `notion-itsm.md` (the project's map).
 
 **Questions are settled now, not filed.** The person is in the conversation while the idea is being
 created: every question that comes up — from the person's story, the duplicate check, a requirement

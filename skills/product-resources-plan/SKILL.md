@@ -8,6 +8,8 @@ argument-hint: [optional: --currency USD|EUR|RUB …; --refresh to recalculate a
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
+> **Project config.** `notion-itsm.md` and `extensions.md` below are this project's files, found by `config.md` (plugin root) — usually `.startup/` of the project folder, written by `/startup:setup`. No map → stop before touching Notion and send the person to `/startup:setup`. IDs come only from the map, never from a search by name.
+
 > **Demo / public install.** Databases missing from `notion-itsm.md` follow `notion-itsm.md` § «Databases absent in this workspace».
 
 The last step of the founder's start: `product-start` (what) → `product-new-idea` (which ideas, in what scope) → `product-competitors` (against whom, for how
