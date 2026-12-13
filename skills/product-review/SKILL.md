@@ -98,6 +98,9 @@ verbatim).
 - Never create a duplicate: when unsure whether a remark matches an existing record, show both to the PO.
 - Customer names and personal data from screenshots do not go into Ideas or requirements.
 
+If this run opens a requirements mirror PR, run `requirements-mirror.md` § Lifecycle through the
+review, merge and Notion status update in this session. Report any unresolved gate in the final handoff.
+
 ## What's next — mandatory handoff
 Finish with a **"What's next"** block per the `handoff.md` canon:
 - **Artifacts:** the final "remark → class → record (full link)" table; closed tasks; the requirements

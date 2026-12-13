@@ -116,6 +116,9 @@ No personal data or customer names in the Idea — "customer from ticket #N" and
 - Never rewrite an Active requirement in place — supersede it (`notion-itsm.md`).
 - A Service Catalog record is created only for a confirmed new service, as `In development`.
 
+If this run opens a requirements mirror PR, run `requirements-mirror.md` § Lifecycle through the
+review, merge and Notion status update in this session. Report any unresolved gate in the final handoff.
+
 ## What's next — mandatory handoff
 Finish with a **"What's next"** block per the `handoff.md` canon:
 - **Artifacts:** the idea (full link) or a comment on the matched one; decisions in the Decision Log and new
