@@ -77,18 +77,18 @@ verified_by: [<repo>/e2e/cases/<case>.yaml]   # optional
    and "What this changes for development" (one line on which code/plans are affected).
 2. **Right after opening the PR, put its URL into the record's `Mirror PR` property** (each record the PR
    adds or flips). The skill that opens the PR fills it; nobody ticks it by hand.
-3. **See the PR through to the merge, in the same session.** A `req:` PR is not left hanging:
+3. **See the PR through to the merge, in the same session.** Follow `handoff.md` § Own the PR through review and the requirement-specific gates below:
    - **Wait for the review.** The PR's checks and the review of its **current head commit** by the review bot
      (`notion-itsm.md` § Scope `review bot`; none → the reviews the repository requires). GitHub:
      `gh pr checks <n> -R <docs repo> --watch`, then `gh pr view <n> -R <docs repo> --json
      reviewDecision,mergeStateStatus,reviews,comments`; Forgejo: `forge` of the dev or product-ops plugin when
      installed, else the PR's page. Look every minute or two, up to 30 minutes; tell the person once what you
      wait for.
-   - **Comments or changes requested** → go through each one. The wording or meaning of the rule is the
+   - **Comments or changes requested** → process actionable feedback with `dev-respond-review` in caller mode
+     (or its equivalent in `handoff.md` when the dev plugin is absent). The wording or meaning of the rule is the
      Product Owner's: ask in this session (or name who decides), change the Statement in Notion first, then
      re-sync the file. Form (front matter, layout, norm records, «Norm records to review», a failing
-     `spec-check`) → fix it in the PR. A remark you disagree with → reply in the PR with the reason. Push, answer
-     each comment, wait again. At most 3 rounds; then stop and hand the open points to a human.
+     `spec-check`) → fix it in the PR. A remark you disagree with → reply in the PR with the reason. Repeat the wait on each new head. At most 3 rounds; then stop and hand the open points to a human.
    - **Merge** when all hold: the checks passed; the review bot approved the head commit (or
      `reviewDecision = APPROVED`); no change request of a person is open; the PR is mergeable; the PO approved
      the rule — the person in this session is the PO, or the PO approved the PR (§ Recording an answer).
