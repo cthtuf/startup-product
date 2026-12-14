@@ -25,7 +25,7 @@ the PO confirms the triage (Step 4). Databases and links — `notion-itsm.md`; r
 
 ## Step 1 — What is up for review
 Unless the PO named the scope, gather it and show a short list:
-- Development Tasks in `Deployed` (and `Done` over the period the PO names), grouped by product, with the plan
+- Development Tasks in `Deployed`, or in `In review` with `Deployed at` and successful rollout E2E evidence (and `Done` over the period the PO names), grouped by product, with the plan
   brief, Plan PR and `Deployed at`;
 - the Release Calendar entries for the period ("what changed for the user");
 - open bugs and Product Questions on the same ideas — so the PO doesn't re-report what is known.
