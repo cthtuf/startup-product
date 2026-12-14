@@ -107,6 +107,27 @@ verified_by: [<repo>/e2e/cases/<case>.yaml]   # optional
 on the default branch of `<docs repo>`. Empty `Mirror PR` on an Active record = not synced:
 `product-monitor` finds it and opens the missing PR by this flow.
 
+## Consolidate equivalent requirements
+
+Start from the active records in scope. Before changing them, show the PO the replacement statement and
+a mapping from each predecessor to the replacement clause and affected checks. Preserve identifiers and
+history. Require explicit PO agreement if the new wording changes applicability, limits or exceptions.
+
+Create the replacement in Notion as Proposed. In one docs PR add the replacement and mark every
+predecessor superseded with its `superseded_by` pointing at the new REQ. Preserve reciprocal traceability
+using the schema the target docs repo and Notion currently support. If the repo only accepts a single
+`supersedes` value, do not switch it to a list speculatively. Verify whether multiple forward links and
+a complete predecessor mapping are supported by the validator, using the PR and the Notion record to
+retain the full mapping. If the validator requires reciprocal links that cannot express the group, stop
+and report the schema dependency before opening the compaction PR.
+
+Check the reviewer consumes only active requirements. Audit downstream references, including pending
+plan headers, norm basis, QA cases and test selectors. Include the migration map in the PR, migrate
+references that are required at merge, and preserve historical IDs in merged plans and test evidence.
+Follow Lifecycle through review and merge. After verifying the docs merge, activate the replacement
+in Notion and mark all predecessors Superseded. If interrupted, reconcile these statuses from the
+merged PR on the next run.
+
 ## Norm records (`spec/` in `<docs repo>`)
 Format, profiles and lifecycle: `spec/README.md` of `<docs repo>`.
 - **New norm.** When the requirement defines observable computed or behavioural rules (a number, a unit,
