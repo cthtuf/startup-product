@@ -1,10 +1,14 @@
 ---
 name: product-start
 description: Starting point for a founder or product owner — fills The Product and Vision & Strategy in Notion via questions, extracts ideas, then hands off to product-new-idea. Activates on «стартуем продукт», «у меня идея продукта», «заполни описание продукта»; "start product", "fill company overview".
-argument-hint: [optional: the product in one phrase, a link to a pitch / document / transcript] [--section product|strategy]
+argument-hint: "[optional: the product in one phrase, a link to a pitch / document / transcript] [--section product|strategy]"
 ---
 
 # Product: start (founder → Company Overview → ideas)
+
+> **Secrets.** Keep secret values out of tool output and chat. A confirmed exposure requires an
+> **Incidents** record with `Type = Security` in the project's mapped Notion database. Follow
+> [Secret handling and exposure](../../secret-handling.md) before further work.
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 

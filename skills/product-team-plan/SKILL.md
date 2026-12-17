@@ -1,10 +1,14 @@
 ---
 name: product-team-plan
 description: Team and resource plan for the product (people and AI agents) — roles per stage, company structure, Roles and Assignments, RASCI and gaps. Activates on «спланируй команду», «какие нужны роли», «заполни RASCI», «структура компании»; "team plan", "fill RASCI".
-argument-hint: [optional: --stage MVP|Launch|Growth|Scale] — without an argument: all stages, focus on the nearest
+argument-hint: "[optional: --stage MVP|Launch|Growth|Scale] — without an argument: all stages, focus on the nearest"
 ---
 
 # Product: team plan (people + agents per stage)
+
+> **Secrets.** Keep secret values out of tool output and chat. A confirmed exposure requires an
+> **Incidents** record with `Type = Security` in the project's mapped Notion database. Follow
+> [Secret handling and exposure](../../secret-handling.md) before further work.
 
 > **Language.** Talk to the user in the user's language: questions, options, drafts, text written to Notion / PRs and the "What's next" block. Section and field names quoted in this file are canonical; render them in the user's language unless they are database properties or values.
 
